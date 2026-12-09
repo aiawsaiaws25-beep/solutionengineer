@@ -1,0 +1,72 @@
+# Which postings the agent keeps. Titles are matched case-insensitively (Python regex).
+role_families:
+  solutions_engineering:
+    - 'solutions?\s+(engineer|architect|consultant|specialist|lead|manager)'
+    - 'sales\s+engineer'
+    - 'pre[\s-]?sales'
+    - 'customer\s+engineer'
+    - 'field\s+engineer'
+    - 'technical\s+(account\s+manager|solutions|consultant|specialist)'
+    - 'partner\s+(solutions|engineer|architect)'
+    - 'value\s+engineer'
+    - 'implementation\s+(engineer|consultant|architect)'
+    - 'integration\s+engineer'
+    - 'deployment\s+(engineer|strategist)'
+    - 'customer\s+success\s+engineer'
+    - 'technical\s+success'
+  forward_deployed:
+    - 'forward[\s-]+deployed'
+    - '\bfde\b'
+    - 'deployed\s+engineer'
+    - 'applied\s+ai\s+(engineer|architect|specialist)'
+    - 'ai\s+deployment'
+    - 'agent\s+(engineer|deployment)'
+  ai_engineering:
+    - '\b(ai|ml|llm|genai|gen\s*ai)\s+(engineer|architect|developer)'
+    - 'machine\s+learning\s+engineer'
+    - 'prompt\s+engineer'
+
+# Titles containing these are dropped even if a family matched.
+exclude_titles:
+  - '\bintern(ship)?\b'
+  - 'recruit'
+
+# Locations kept. A job is kept if ANY of its locations matches uae or remote.
+locations:
+  uae:
+    - 'dubai'
+    - 'abu\s*dhabi'
+    - 'sharjah'
+    - '\buae\b'
+    - 'united\s+arab\s+emirates'
+    - '\bdxb\b'
+  gcc:            # kept and tagged, useful when you widen the search
+    - 'riyadh'
+    - 'saudi'
+    - 'doha'
+    - 'qatar'
+    - 'bahrain'
+    - 'kuwait'
+    - 'muscat'
+    - '\boman\b'
+    - '\bksa\b'
+  remote:
+    - 'remote'
+    - 'anywhere'
+    - 'distributed'
+  # A remote posting is kept only when its scope is one of these, or when it says
+  # just "Remote" and lists no specific city or country anywhere.
+  # "Remote - California" or "Distributed | Canada" are dropped: they need local work rights.
+  remote_allowed_scopes:
+    - 'emea'
+    - 'mena'
+    - 'middle\s+east'
+    - 'gulf'
+    - '\bgcc\b'
+    - 'world\s*wide'
+    - 'global'
+    - 'anywhere'
+    - 'international'
+
+# Keep GCC (Saudi, Qatar...) jobs too?
+include_gcc: true

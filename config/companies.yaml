@@ -1,0 +1,142 @@
+# Companies whose public job boards are collected every day.
+# Every entry below was checked live on 2026-12-09 and returned open jobs.
+# ats: greenhouse | lever | ashby | workable     slug: the board name in the ATS URL
+# uae: true when the company had UAE-based postings on the check date
+# Add more with:  python -m jobagent verify --ats ashby --slug <name>
+companies:
+  # --- UAE / GCC headquartered or with UAE hiring ---
+  - {name: Careem, ats: greenhouse, slug: careem, uae: true}
+  - {name: Tamara, ats: greenhouse, slug: tamara, uae: true}
+  - {name: Ziina, ats: ashby, slug: ziina, uae: true}
+  - {name: Foodics, ats: workable, slug: foodics, uae: true}
+  - {name: Shipa, ats: workable, slug: shipa, uae: true}
+  - {name: Salla, ats: workable, slug: salla}
+  - {name: Lucidya, ats: workable, slug: lucidya}
+  - {name: Thndr, ats: ashby, slug: thndr}
+  - {name: Binance, ats: greenhouse, slug: binance, uae: true}
+  - {name: Bybit, ats: greenhouse, slug: bybit, uae: true}
+  - {name: OKX, ats: greenhouse, slug: okx, uae: true}
+  - {name: Bitpanda, ats: greenhouse, slug: bitpanda, uae: true}
+  - {name: Thunes, ats: greenhouse, slug: thunes, uae: true}
+  - {name: Coinbase, ats: greenhouse, slug: coinbase, uae: true}
+  - {name: Collibra, ats: greenhouse, slug: collibra, uae: true}
+  - {name: Celonis, ats: greenhouse, slug: celonis, uae: true}
+  - {name: Datadog, ats: greenhouse, slug: datadog, uae: true}
+  - {name: MongoDB, ats: greenhouse, slug: mongodb, uae: true}
+  - {name: Palantir, ats: lever, slug: palantir, uae: true}
+  - {name: Airwallex, ats: ashby, slug: airwallex, uae: true}
+  - {name: Cohere, ats: ashby, slug: cohere, uae: true}
+  - {name: ElevenLabs, ats: ashby, slug: elevenlabs, uae: true}
+  - {name: OpenAI, ats: ashby, slug: openai, uae: true}
+  - {name: Cognition, ats: ashby, slug: cognition, uae: true}
+  # --- AI labs and AI-native companies (remote / EMEA roles) ---
+  - {name: Anthropic, ats: greenhouse, slug: anthropic}
+  - {name: Scale AI, ats: greenhouse, slug: scaleai}
+  - {name: Together AI, ats: greenhouse, slug: togetherai}
+  - {name: CoreWeave, ats: greenhouse, slug: coreweave}
+  - {name: AssemblyAI, ats: greenhouse, slug: assemblyai}
+  - {name: Glean, ats: greenhouse, slug: gleanwork}
+  - {name: Hugging Face, ats: workable, slug: huggingface}
+  - {name: Perplexity, ats: ashby, slug: perplexity}
+  - {name: Sierra, ats: ashby, slug: sierra}
+  - {name: Decagon, ats: ashby, slug: decagon}
+  - {name: Harvey, ats: ashby, slug: harvey}
+  - {name: LangChain, ats: ashby, slug: langchain}
+  - {name: LlamaIndex, ats: ashby, slug: llamaindex}
+  - {name: Writer, ats: ashby, slug: writer}
+  - {name: Character.AI, ats: ashby, slug: character}
+  - {name: Baseten, ats: ashby, slug: baseten}
+  - {name: Fireworks AI, ats: ashby, slug: fireworks}
+  - {name: Modal, ats: ashby, slug: modal}
+  - {name: Anyscale, ats: ashby, slug: anyscale}
+  - {name: Pinecone, ats: ashby, slug: pinecone}
+  - {name: Weaviate, ats: ashby, slug: weaviate}
+  - {name: Deepgram, ats: ashby, slug: deepgram}
+  - {name: Speechmatics, ats: ashby, slug: speechmatics}
+  - {name: Synthesia, ats: ashby, slug: synthesia}
+  - {name: Tavus, ats: ashby, slug: tavus}
+  - {name: Bland AI, ats: ashby, slug: bland}
+  - {name: Vapi, ats: ashby, slug: vapi}
+  - {name: Parloa, ats: ashby, slug: parloa}
+  - {name: Braintrust, ats: ashby, slug: braintrust}
+  - {name: Patronus AI, ats: ashby, slug: patronus}
+  - {name: Dust, ats: ashby, slug: dust}
+  - {name: Lovable, ats: ashby, slug: lovable}
+  - {name: Replit, ats: ashby, slug: replit}
+  - {name: Magic, ats: ashby, slug: magic}
+  - {name: Poolside, ats: ashby, slug: poolside}
+  - {name: Reka, ats: ashby, slug: reka}
+  - {name: Runway, ats: ashby, slug: runway}
+  - {name: Pika, ats: ashby, slug: pika}
+  - {name: Suno, ats: ashby, slug: suno}
+  - {name: Photoroom, ats: ashby, slug: photoroom}
+  - {name: n8n, ats: ashby, slug: n8n}
+  # --- Data, cloud and dev-tool companies with big SE teams ---
+  - {name: Databricks, ats: greenhouse, slug: databricks}
+  - {name: Fivetran, ats: greenhouse, slug: fivetran}
+  - {name: Starburst, ats: greenhouse, slug: starburst}
+  - {name: Dremio, ats: greenhouse, slug: dremio}
+  - {name: Dataiku, ats: greenhouse, slug: dataiku}
+  - {name: Sigma Computing, ats: greenhouse, slug: sigmacomputing}
+  - {name: Elastic, ats: greenhouse, slug: elastic}
+  - {name: Cloudflare, ats: greenhouse, slug: cloudflare}
+  - {name: GitLab, ats: greenhouse, slug: gitlab}
+  - {name: Grafana Labs, ats: greenhouse, slug: grafanalabs}
+  - {name: New Relic, ats: greenhouse, slug: newrelic}
+  - {name: PagerDuty, ats: greenhouse, slug: pagerduty}
+  - {name: Okta, ats: greenhouse, slug: okta}
+  - {name: Twilio, ats: greenhouse, slug: twilio}
+  - {name: Vercel, ats: greenhouse, slug: vercel}
+  - {name: Samsara, ats: greenhouse, slug: samsara}
+  - {name: Airtable, ats: greenhouse, slug: airtable}
+  - {name: Figma, ats: greenhouse, slug: figma}
+  - {name: Intercom, ats: greenhouse, slug: intercom}
+  - {name: Braze, ats: greenhouse, slug: braze}
+  - {name: Mixpanel, ats: greenhouse, slug: mixpanel}
+  - {name: Workato, ats: greenhouse, slug: workato}
+  - {name: ClickHouse, ats: ashby, slug: clickhouse}
+  - {name: MotherDuck, ats: ashby, slug: motherduck}
+  - {name: Hex, ats: ashby, slug: hex}
+  - {name: Airbyte, ats: ashby, slug: airbyte}
+  - {name: Temporal, ats: ashby, slug: temporal}
+  - {name: Supabase, ats: ashby, slug: supabase}
+  - {name: PostHog, ats: ashby, slug: posthog}
+  - {name: Linear, ats: ashby, slug: linear}
+  - {name: Notion, ats: ashby, slug: notion}
+  - {name: Attio, ats: ashby, slug: attio}
+  - {name: Cribl, ats: ashby, slug: cribl}
+  - {name: Snyk, ats: ashby, slug: snyk}
+  - {name: 1Password, ats: ashby, slug: 1password}
+  - {name: Vanta, ats: ashby, slug: vanta}
+  - {name: Drata, ats: ashby, slug: drata}
+  - {name: Zapier, ats: ashby, slug: zapier}
+  - {name: Hightouch, ats: ashby, slug: hightouch}
+  - {name: Neon, ats: ashby, slug: neon}
+  - {name: Pigment, ats: lever, slug: pigment}
+  - {name: Outreach, ats: lever, slug: outreach}
+  # --- Fintech / payments ---
+  - {name: Stripe, ats: greenhouse, slug: stripe}
+  - {name: Adyen, ats: greenhouse, slug: adyen}
+  - {name: Brex, ats: greenhouse, slug: brex}
+  - {name: Ripple, ats: greenhouse, slug: ripple}
+  - {name: Wise, ats: greenhouse, slug: wise}
+  - {name: Monzo, ats: greenhouse, slug: monzo}
+  - {name: N26, ats: greenhouse, slug: n26}
+  - {name: Gusto, ats: greenhouse, slug: gusto}
+  - {name: Ramp, ats: ashby, slug: ramp}
+  - {name: Plaid, ats: ashby, slug: plaid}
+  - {name: Oyster HR, ats: ashby, slug: oyster}
+  - {name: Ashby, ats: ashby, slug: ashby}
+  # --- Added 2026-12-09 (security, infra, data; several with Dubai offices) ---
+  - {name: Snowflake, ats: ashby, slug: snowflake, uae: true}
+  - {name: Pure Storage, ats: greenhouse, slug: purestorage, uae: true}
+  - {name: Rubrik, ats: greenhouse, slug: rubrik, uae: true}
+  - {name: Netskope, ats: greenhouse, slug: netskope, uae: true}
+  - {name: Cato Networks, ats: greenhouse, slug: catonetworks, uae: true}
+  - {name: Redis, ats: ashby, slug: redis, uae: true}
+  - {name: Zscaler, ats: greenhouse, slug: zscaler}
+  - {name: Wiz, ats: greenhouse, slug: wizinc}
+  - {name: C3 AI, ats: greenhouse, slug: c3iot}
+  - {name: Typeface, ats: greenhouse, slug: typeface}
+  - {name: Cresta, ats: greenhouse, slug: cresta}
+  - {name: Canonical, ats: greenhouse, slug: canonical}
