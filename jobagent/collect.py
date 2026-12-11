@@ -53,7 +53,7 @@ def run(only: list[str] | None = None) -> dict:
             seen_ids = []
             for p in postings:
                 fam = role_family(p.title)
-                reg = region(p.locations, p.is_remote, p.title) if fam else None
+                reg = region(p.locations, p.is_remote, p.title, p.description) if fam else None
                 if not (fam and reg):
                     continue
                 stats["kept"] += 1
@@ -94,7 +94,7 @@ def run(only: list[str] | None = None) -> dict:
 
 def verify(ats: str, slug: str) -> str:
     postings = fetch_company({"name": slug, "ats": ats, "slug": slug})
-    kept = [p for p in postings if role_family(p.title) and region(p.locations, p.is_remote, p.title)]
+    kept = [p for p in postings if role_family(p.title) and region(p.locations, p.is_remote, p.title, p.description)]
     if not postings:
         return f"{ats}/{slug}: no board found (or no open jobs)"
     return f"{ats}/{slug}: {len(postings)} open jobs, {len(kept)} match your roles and locations"

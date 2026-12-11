@@ -25,7 +25,7 @@ def role_family(title: str) -> str | None:
     return None
 
 
-def region(locations: list[str], is_remote: bool = False, title: str = "") -> str | None:
+def region(locations: list[str], is_remote: bool = False, title: str = "", description: str = "") -> str | None:
     """Return 'uae', 'gcc' or 'remote' for a kept posting, else None."""
     _, _, loc, include_gcc = _compiled()
     any_match = lambda pats, text: any(p.search(text) for p in pats)  # noqa: E731
@@ -47,10 +47,19 @@ def region(locations: list[str], is_remote: bool = False, title: str = "") -> st
     title_remote = any_match(loc["remote"], title)
     if any(s and any_match(allowed, s) for s in scopes) or (title_remote and any_match(allowed, title)):
         return "remote"
-    # 2) plain "Remote" with no city/country attached anywhere
-    if all(not s for s in scopes):
+    # 2) plain "Remote" with no city/country attached anywhere, unless the text ties it to the US
+    if all(not s for s in scopes) and not _US_ONLY.search(f"{title}\n{description}"):
         return "remote"
     return None
+
+
+_US_ONLY = re.compile(
+    r"security clearance|\bclearance\b|u\.?s\.? citizen|united states citizen|"
+    r"(authori[sz]ed|eligible|able) to work in the (u\.?s\.?|united states)|"
+    r"(located|based|reside|residing|live) in the (u\.?s\.?|united states|us)\b|"
+    r"\b(us|u\.s\.)[- ]based\b|\b(us|u\.s\.) only\b|\bfederal\b|\bitar\b",
+    re.I,
+)
 
 
 def _scope(location: str, remote_pats) -> str:

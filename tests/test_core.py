@@ -32,6 +32,8 @@ def test_region():
     assert filters.region(["Distributed", "Canada"]) is None
     assert filters.region(["Belgrade", "London"], is_remote=True) is None
     assert filters.region(["Remote (Worldwide)"]) == "remote"
+    assert filters.region(["Remote"], description="Must hold an active security clearance.") is None
+    assert filters.region(["Remote"], description="You must be authorized to work in the United States.") is None
     assert filters.region(["Distributed", "Remote - EMEA"]) == "remote"
 
 
