@@ -39,6 +39,9 @@ def region(locations: list[str], is_remote: bool = False, title: str = "") -> st
     # Note: "EMEA" in a title alone (e.g. a London office role covering EMEA) does not make it remote.
     if not is_remote:
         return None
+    # "(Onsite - Lexington Park, MD)" in a title overrides a "Remote" location field.
+    if re.search(r"\bon-?site\b", title, re.I) and not any_match(loc["remote"], title):
+        return None
     scopes = [_scope(l, loc["remote"]) for l in locations]
     # 1) an explicit region we accept, e.g. "Remote - EMEA", "Worldwide"
     title_remote = any_match(loc["remote"], title)

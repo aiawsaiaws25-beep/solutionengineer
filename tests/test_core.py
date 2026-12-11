@@ -27,6 +27,7 @@ def test_region():
     assert filters.region(["San Francisco, CA"]) is None
     assert filters.region([], is_remote=True) == "remote"
     assert filters.region(["Remote"]) == "remote"
+    assert filters.region(["Remote"], title="Forward Deployed Engineer (Onsite - Lexington Park, MD)") is None
     assert filters.region(["Remote - California"]) is None
     assert filters.region(["Distributed", "Canada"]) is None
     assert filters.region(["Belgrade", "London"], is_remote=True) is None
